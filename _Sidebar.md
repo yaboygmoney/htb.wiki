@@ -1,0 +1,1 @@
+<img src="https://www.hackthebox.eu/badge/image/56685" alt="Hack The Box">
