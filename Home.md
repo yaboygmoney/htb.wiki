@@ -4,4 +4,6 @@
 * <a href=https://github.com/yaboygmoney/HackTheBoxWriteups/wiki/Luke>Luke</a></P>
 * <a href=https://github.com/yaboygmoney/HackTheBoxWriteups/wiki/Luke>Jarvis</a></P>
 * <a href=https://github.com/yaboygmoney/HackTheBoxWriteups/wiki/Luke>Bastion</a></P>
+* <a href=https://github.com/yaboygmoney/HackTheBoxWriteups/wiki/Luke>Haystack</a></P>
+* <a href=https://github.com/yaboygmoney/HackTheBoxWriteups/wiki/Luke>La Casa De Papel</a></P>
 
